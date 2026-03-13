@@ -1,0 +1,44 @@
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12
+
+# Pydantic
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# Database
+sqlalchemy==2.0.35
+asyncpg==0.30.0
+alembic==1.13.3
+
+# Task queue
+celery[redis]==5.4.0
+redis==5.1.1
+
+# OCR
+paddlepaddle==2.6.1
+paddleocr==2.8.1
+
+# VLM (vLLM client via OpenAI-compatible API)
+openai==1.51.0
+httpx==0.27.2
+
+# Image processing
+opencv-python-headless==4.10.0.84
+Pillow==10.4.0
+pdf2image==1.17.0
+numpy==1.26.4
+
+# NLP / text processing
+python-dateutil==2.9.0
+python-Levenshtein==0.25.1
+
+# Logging
+structlog==24.4.0
+
+# Dev / testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+pytest-cov==5.0.0
+httpx==0.27.2
